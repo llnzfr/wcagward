@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="wcagward banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#082032"/>
+      <stop offset="1" stop-color="#0b2b24"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+  <g transform="translate(1082,148)">
+    <path d="M0 -66 L62 -40 V8 C62 48 32 68 0 78 C-32 68 -62 48 -62 8 V-40 Z" fill="#0d2f3a" stroke="url(#accent)" stroke-width="7"/>
+    <path d="M-30 6 L-8 28 L34 -20" fill="none" stroke="#5eead4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="42" y="-54" width="62" height="40" rx="10" fill="#082032" stroke="#38bdf8" stroke-width="4"/>
+    <text x="73" y="-26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#e0f2fe">AA</text>
+  </g>
+  <text x="72" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#f8fafc">wcagward</text>
+  <text x="74" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#dbeafe">Offline WCAG 2.2 static accessibility auditor — 14 rules, HTML input, SARIF output</text>
+  <rect x="74" y="202" width="270" height="6" rx="3" fill="url(#accent)"/>
+  <text x="74" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#5eead4">llnzfr  ·  v1.0.0  ·  Python 3.11+  ·  MIT  ·  find barriers before your users do</text>
+</svg>

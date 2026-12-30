@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wcagward"
+version = "1.0.0"
+description = "Offline static accessibility auditor for HTML pages: 14 WCAG 2.2-mapped rules, stable fingerprints, text/JSON/SARIF reports and CI exit codes"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "llnzfr"}]
+keywords = ["accessibility", "a11y", "wcag", "wcag22", "html", "audit", "linter", "sarif", "offline", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Internet :: WWW/HTTP",
+  "Environment :: Console",
+]
+
+[project.scripts]
+wcagward = "wcagward.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

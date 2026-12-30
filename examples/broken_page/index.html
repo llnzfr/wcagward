@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Broken checkout example</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; }
+    .muted { color: #666; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/"><img src="logo.svg" alt="Acme Shop" width="96" height="32"></a>
+  </header>
+  <main>
+    <h1>Checkout</h1>
+    <img src="promo.png">
+    <form>
+      <input type="email" name="email">
+      <select name="country"><option>Spain</option></select>
+      <button type="submit"></button>
+    </form>
+    <div tabindex="2">Skip link placed late</div>
+    <table>
+      <tr><td>Item</td><td>Price</td></tr>
+      <tr><td>Book</td><td>12</td></tr>
+    </table>
+    <video src="intro.mp4"></video>
+    <h4>Shipping details</h4>
+    <div aria-hidden="true"><button>Close</button></div>
+    <img src="avatar.png" alt="Customer avatar">
+    <button aria-label="Open help">?</button>
+  </main>
+</body>
+</html>
